@@ -8,7 +8,7 @@ Los cuales se interpretan como inputs dentro del sistema.
 Al mismo tiempo, los outputs son las 5 señales que se generan dependiendo de cuantos sensores sean activados, siendo estas:
 * H1: Tanque vacío
 * H2: Nivel de agua muy bajo
-* H3: Nivel de agua deseado
+* H3: Nivel de agua normal
 * H4: Tanque muy lleno
 * H5: Error
 # Lógica
@@ -42,11 +42,18 @@ En donde la Alarma (es decir, el error) se activa cuando el Sensor 3 se activa s
 | 1   | 1  | 1  | 0 |
 
 # CODESYS y HMI
-Primero se implementó una simulación en CODESYS a través de su aspecto de visualización. Para esto se generaron las siguientes variables globales:
+Primero se implementó una simulación en CODESYS a través de su aspecto de visualización. Para esto se generaron las siguientes variables globales, End donde las variables "_L" representan los sensores (Low level, Medium level, High level), las variables "T_" representan las señales del tanque (Tank at zero, Tank low, Tank normal, Tank full):
+
 <img width="257" height="613" alt="Captura de pantalla 2026-04-09 230519" src="https://github.com/user-attachments/assets/0ee7670d-f8a2-4e37-a42a-dbeb804a8653" />
-End donde las variables "_L" representan los sensores (Low level, Medium level, High level)
+
+También se añadieron unas variables tipo NOT. Estas sirven su propósito exclusivamente en la visualización, puesto que esta se animó con una serie de rectángulos que representan el nivel del tanque, con estos permaneciendo invisibles con la homónima propiedad de CODESYS hasta que su señal correspondiente se active.
+
+<img width="1119" height="454" alt="Captura de pantalla 2026-04-09 232337" src="https://github.com/user-attachments/assets/6b4106d2-7c0e-4ba5-93d3-7a9f1d658bf7" />
+
+<img width="1158" height="508" alt="image" src="https://github.com/user-attachments/assets/7aa56db2-b41c-4128-b6dc-b67d6239912a" />
 
 # OpenPLC
+Para OpenPLC se 
 ## Esquemáticas
 <img width="723" height="541" alt="Captura de pantalla 2026-04-09 225708" src="https://github.com/user-attachments/assets/fc0f3b33-4d71-48f1-a88a-4a388c543c07"/>
 
