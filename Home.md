@@ -1,7 +1,18 @@
 # Descripción
-Para este experimento se pidió simular un proceso de monitoreo de un tanque de agua. En este proceso se requieren 
-# CODESYS y HMI
+Para este experimento se pidió simular un proceso de monitoreo de un tanque de agua. En este proceso se requiere simular a los tres sensores que indican el nivel del agua del tanque, siendo estos:
+* Sensor 1: Nivel Bajo
+* Sensor 2: Nivel Medio
+* Sensor 3: Nivel Alto
+Los cuales se interpretan como inputs dentro del sistema.
+
+Al mismo tiempo, los outputs son las 5 señales que se generan dependiendo de cuantos sensores sean activados, siendo estas:
+* H1: Tanque vacío
+* H2: Nivel de agua muy bajo
+* H3: Nivel de agua deseado
+* H4: Tanque muy lleno
+* H5: Error
 # Lógica
+Con esto en mente se creó la siguiente tabla de verdad, en el cual, cualquier caso no
 ## Tabla de verdad
 | Sensor 1  | Sensor 2 | Sensor 3 | Señal |
 | ------------- | ------------- | ------------- | ------------- |
@@ -13,7 +24,14 @@ Para este experimento se pidió simular un proceso de monitoreo de un tanque de 
 | 1   | 0  | 1  | H5 |
 | 1   | 1  | 0  | H3 |
 | 1   | 1  | 1  | H4 |
-## Diagrama Ladder
-<img width="1122" height="693" alt="Captura de pantalla 2026-04-09 185039" src="https://github.com/user-attachments/assets/90b1b075-ef57-4739-8845-f32b9f8712b1" />
 
+## Diagrama Ladder
+Después
+<img width="1122" height="693" alt="Captura de pantalla 2026-04-09 185039" src="https://github.com/user-attachments/assets/90b1b075-ef57-4739-8845-f32b9f8712
+
+# CODESYS y HMI
+
+## Esquemáticas
+<img width="723" height="541" alt="Captura de pantalla 2026-04-09 225708" src="https://github.com/user-attachments/assets/fc0f3b33-4d71-48f1-a88a-4a388c543c07" />
+b1" />
 # Hardware de verdad
