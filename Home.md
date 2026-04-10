@@ -27,8 +27,9 @@ Con esto en mente se creó la siguiente tabla de verdad, en el cual, cualquier c
 
 ## Diagrama Ladder
 Después de ver la tabla de verdad, se notó que los errores solo ocurren cuando un sensor superior se activa sin que los sensores anteriores se activen, por lo cual se generó el siguiente diagrama ladder:
-<img width="1122" height="693" alt="Captura de pantalla 2026-04-09 185039" src="https://github.com/user-attachments/assets/90b1b075-ef57-4739-8845-f32b9f8712
-En donde la Alarma (es decir, el error) se activa cuando el Sensor 3 se activa sin estar activado el 2, o cuando el 2 se activa sin estar activado el 1.
+<img width="1122" height="693" alt="Captura de pantalla 2026-04-09 185039" src="https://github.com/user-attachments/assets/90b1b075-ef57-4739-8845-f32b9f8712b1" />
+
+En donde la Alarma (es decir, el error) se activa cuando el Sensor 3 se activa sin estar activado el 2, o cuando el 2 se activa sin estar activado el 1. También se generó un latch al inicio del diagrama para simular el inicio y final del proceso.
 | S1  | S2 | S3 | Alarma |
 | ------------- | ------------- | ------------- | ------------- |
 | 0   | 0  | 0  | 0 |
@@ -41,8 +42,11 @@ En donde la Alarma (es decir, el error) se activa cuando el Sensor 3 se activa s
 | 1   | 1  | 1  | 0 |
 
 # CODESYS y HMI
-Primero se implementó una simulación en CODESYS a través de su
-#OpenPLC
+Primero se implementó una simulación en CODESYS a través de su aspecto de visualización. Para esto se generaron las siguientes variables globales:
+<img width="257" height="613" alt="Captura de pantalla 2026-04-09 230519" src="https://github.com/user-attachments/assets/0ee7670d-f8a2-4e37-a42a-dbeb804a8653" />
+End donde las variables "_L" representan los sensores (Low level, Medium level, High level)
+
+# OpenPLC
 ## Esquemáticas
 <img width="723" height="541" alt="Captura de pantalla 2026-04-09 225708" src="https://github.com/user-attachments/assets/fc0f3b33-4d71-48f1-a88a-4a388c543c07"/>
 
