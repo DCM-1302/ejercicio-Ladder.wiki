@@ -27,7 +27,7 @@ Con esto en mente se creó la siguiente tabla de verdad, en el cual, cualquier c
 
 ## Diagrama Ladder
 Después de ver la tabla de verdad, se notó que los errores solo ocurren cuando un sensor superior se activa sin que los sensores anteriores se activen, por lo cual se generó el siguiente diagrama ladder:
-<img width="1122" height="693" alt="Captura de pantalla 2026-04-09 185039" src="https://github.com/user-attachments/assets/90b1b075-ef57-4739-8845-f32b9f8712/>
+<img width="1122" height="693" alt="Captura de pantalla 2026-04-09 185039" src="https://github.com/user-attachments/assets/90b1b075-ef57-4739-8845-f32b9f8712
 En donde la Alarma (es decir, el error) se activa cuando el Sensor 3 se activa sin estar activado el 2, o cuando el 2 se activa sin estar activado el 1.
 | S1  | S2 | S3 | Alarma |
 | ------------- | ------------- | ------------- | ------------- |
