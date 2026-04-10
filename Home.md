@@ -1,5 +1,5 @@
-# Introducción
-
+# Descripción
+Para este experimento se pidió simular un proceso de monitoreo de un tanque de agua. En este proceso se requieren 
 # CODESYS y HMI
 # Lógica
 ## Tabla de verdad
@@ -16,4 +16,4 @@
 ## Diagrama Ladder
 <img width="1122" height="693" alt="Captura de pantalla 2026-04-09 185039" src="https://github.com/user-attachments/assets/90b1b075-ef57-4739-8845-f32b9f8712b1" />
 
-# 
+# Hardware de verdad
