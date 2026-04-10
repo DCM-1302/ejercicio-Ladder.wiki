@@ -12,7 +12,7 @@ Al mismo tiempo, los outputs son las 5 señales que se generan dependiendo de cu
 * H4: Tanque muy lleno
 * H5: Error
 # Lógica
-Con esto en mente se creó la siguiente tabla de verdad, en el cual, cualquier caso no
+Con esto en mente se creó la siguiente tabla de verdad, en el cual, cualquier caso no planteado dentro del problema se cataloga como un error, y por lo tanto un H5
 ## Tabla de verdad
 | Sensor 1  | Sensor 2 | Sensor 3 | Señal |
 | ------------- | ------------- | ------------- | ------------- |
@@ -26,12 +26,24 @@ Con esto en mente se creó la siguiente tabla de verdad, en el cual, cualquier c
 | 1   | 1  | 1  | H4 |
 
 ## Diagrama Ladder
-Después
-<img width="1122" height="693" alt="Captura de pantalla 2026-04-09 185039" src="https://github.com/user-attachments/assets/90b1b075-ef57-4739-8845-f32b9f8712
+Después de ver la tabla de verdad, se notó que los errores solo ocurren cuando un sensor superior se activa sin que los sensores anteriores se activen, por lo cual se generó el siguiente diagrama ladder:
+<img width="1122" height="693" alt="Captura de pantalla 2026-04-09 185039" src="https://github.com/user-attachments/assets/90b1b075-ef57-4739-8845-f32b9f8712/>
+En donde la Alarma (es decir, el error) se activa cuando el Sensor 3 se activa sin estar activado el 2, o cuando el 2 se activa sin estar activado el 1.
+| S1  | S2 | S3 | Alarma |
+| ------------- | ------------- | ------------- | ------------- |
+| 0   | 0  | 0  | 0 |
+| 0   | 0  | 1  | 1 |
+| 0   | 1  | 0  | 1 |
+| 0   | 1  | 1  | 1 |
+| 1   | 0  | 0  | 0 |
+| 1   | 0  | 1  | 1 |
+| 1   | 1  | 0  | 0 |
+| 1   | 1  | 1  | 0 |
 
 # CODESYS y HMI
-
+Primero se implementó una simulación en CODESYS a través de su
+#OpenPLC
 ## Esquemáticas
-<img width="723" height="541" alt="Captura de pantalla 2026-04-09 225708" src="https://github.com/user-attachments/assets/fc0f3b33-4d71-48f1-a88a-4a388c543c07" />
-b1" />
+<img width="723" height="541" alt="Captura de pantalla 2026-04-09 225708" src="https://github.com/user-attachments/assets/fc0f3b33-4d71-48f1-a88a-4a388c543c07"/>
+
 # Hardware de verdad
