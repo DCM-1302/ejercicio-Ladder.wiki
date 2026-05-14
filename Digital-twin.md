@@ -24,7 +24,16 @@ Para configurar la esp, se hizo uso de un sketch en Arduino IDE diseñado para c
 <img width="930" height="185" alt="image" src="https://github.com/user-attachments/assets/78118fed-e7c6-4274-ba56-bf821e498548" />
 
 ## CODESYS y HMI
-Las direcciones a las cuales asignar pines 
+Las direcciones a las cuales asignar pines se crearon dentro de CODESys. Dentro de este se habilita la operación de Modbus a través de crear un Dispositivo Ethernet dentro del proyecto, el cual se encarga de manejar la conexión a internet, generando un cliente y un servidor. Dentro del servidor, se crearon dos canales, uno para Inputs con código de acceso 2 y uno para Outputs (o Coils), con un código de acceso 15, el cual permite escribir múltiples outputs. La longitud de los canales es la que asigna las direcciones de las señales.
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a017b397-e208-4bda-a6a8-681a3558632c" />
+
+Las variables a tratar dentro del sistema físico luego fueron asignadas también dentro del Servidor.
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c5e32f24-c467-4ad4-b700-54d6c5b42576" />
+
+## Lógica
+La lógica digital se mantuvo igual a la lógica en la versión original del projecto.
 
 # Funcionamiento video
 Para ver el sistema funcionando, haga click en la siguiente imagen:
