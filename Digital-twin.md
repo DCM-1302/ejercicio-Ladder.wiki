@@ -35,7 +35,15 @@ Las variables a tratar dentro del sistema físico luego fueron asignadas tambié
 ## Lógica
 La lógica digital se mantuvo igual a la lógica en la versión original del proyecto, la cual se ve a continuación
 
-<img width="257" height="613" alt="Captura de pantalla 2026-04-09 230519" src="https://github.com/user-attachments/assets/0ee7670d-f8a2-4e37-a42a-dbeb804a8653" />
+<img width="1122" height="693" alt="Captura de pantalla 2026-04-09 185039" src="https://github.com/user-attachments/assets/90b1b075-ef57-4739-8845-f32b9f8712b1" />
+
+En la cual las variables globales fueron asociadas a las variables del Servidor Modbus. Además de eso, se generó otra versión de dichas variables con el propósito de ser asociadas a la visualización para poder alterar los actuadores de manera virtual, puesto que las variables globales ya estaban ocupadas. Estos inputs virtuales se añadieron como variables dentro del propio PLC y no como variables globales.
+
+<img width="220" height="326" alt="image" src="https://github.com/user-attachments/assets/e01821ab-1c76-409b-999f-52c1bc7585f1" />
+
+Para evitar la superposición de los leds, los inputs virtuales y físicos del tanque fueron combinados con una lógica de "or"
+
+<img width="1116" height="517" alt="image" src="https://github.com/user-attachments/assets/aa1735dc-ec66-423b-adbd-7b2c5f4ef9ad" />
 
 # Funcionamiento video
 Para ver el sistema funcionando, haga click en la siguiente imagen:
