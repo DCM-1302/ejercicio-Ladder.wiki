@@ -41,7 +41,7 @@ En la cual las variables globales fueron asociadas a las variables del Servidor 
 
 <img width="220" height="326" alt="image" src="https://github.com/user-attachments/assets/e01821ab-1c76-409b-999f-52c1bc7585f1" />
 
-Para evitar la superposición de los leds, los inputs virtuales y físicos del tanque fueron combinados con una lógica de "or"
+Para evitar la superposición de los leds, los inputs virtuales y físicos del tanque fueron combinados con una lógica de "or".
 
 <img width="1116" height="517" alt="image" src="https://github.com/user-attachments/assets/aa1735dc-ec66-423b-adbd-7b2c5f4ef9ad" />
 
