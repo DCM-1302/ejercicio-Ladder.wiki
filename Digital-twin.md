@@ -18,6 +18,7 @@ A la hora de generar el circuito físico, se replicó la esquemática y mapeo de
 # CODESYS y HMI
 
 # Funcionamiento video
+Para ver el sistema funcionando, haga click en la siguiente imagen:
 
 [![Modbus prueba](https://img.youtube.com/vi/4pVUBF1LWAE/0.jpg)](https://www.youtube.com/watch?v=4pVUBF1LWAE "Modbus prueba")
 
