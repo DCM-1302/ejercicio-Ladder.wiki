@@ -16,10 +16,15 @@ A la hora de generar el circuito físico, se replicó la esquemática y mapeo de
 <img width="1600" height="738" alt="image" src="https://github.com/user-attachments/assets/96e578ff-26d8-41c0-8261-029733e22d02" />
 
 # Montaje virtual
-Para poder conectar la ESP32 a CODESys, se hizo uso del protocolo Modbus, el cual es el actual estándar para la comunicación entre dispositivos celulares
+Para poder conectar la ESP32 a CODESys, se hizo uso del protocolo Modbus, el cual es el actual estándar para la comunicación entre dispositivos industriales. Esto se hace a través de la comunicación Cliente-Servidor, en la cual los dispositivos cliente piden datos y el dispositivo servidor se encarga de proveerlos. Siendo en este caso la ESP32 el cliente y la aplicación CODESys el servidor.
+
+## Configuración ESP32
+Para configurar la esp, se hizo uso de un sketch en Arduino IDE diseñado para conectar la esp a modbus usando la biblioteca wifi pre-instalada y la biblioteca de modbus ModbusIP_ESP8266, que habilita la comunicación a través de protocolo TCP. Dentro de este, aparte de diligenciar la red wifi a la que conectar el microprocesador, se llenaron las listas de direcciones de inputs y outputs y sus respectivos pines para habilitar estos pines para PLC.
+
+<img width="930" height="185" alt="image" src="https://github.com/user-attachments/assets/78118fed-e7c6-4274-ba56-bf821e498548" />
 
 ## CODESYS y HMI
-
+Las direcciones a las cuales asignar pines 
 
 # Funcionamiento video
 Para ver el sistema funcionando, haga click en la siguiente imagen:
