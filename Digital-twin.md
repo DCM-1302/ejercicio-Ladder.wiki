@@ -11,6 +11,9 @@ A la hora de generar el circuito físico, se replicó la esquemática y mapeo de
 
 <img width="742" height="554" alt="Captura de pantalla 2026-04-09 233059" src="https://github.com/user-attachments/assets/39e1aeed-5736-4040-a8a9-e2d042185c18" />
 
+<img width="1600" height="738" alt="image" src="https://github.com/user-attachments/assets/96e578ff-26d8-41c0-8261-029733e22d02" />
+Montaje físico
+
 # 
 
 # Referencias
