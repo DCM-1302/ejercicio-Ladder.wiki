@@ -33,7 +33,9 @@ Las variables a tratar dentro del sistema físico luego fueron asignadas tambié
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c5e32f24-c467-4ad4-b700-54d6c5b42576" />
 
 ## Lógica
-La lógica digital se mantuvo igual a la lógica en la versión original del projecto.
+La lógica digital se mantuvo igual a la lógica en la versión original del proyecto, la cual se ve a continuación
+
+<img width="257" height="613" alt="Captura de pantalla 2026-04-09 230519" src="https://github.com/user-attachments/assets/0ee7670d-f8a2-4e37-a42a-dbeb804a8653" />
 
 # Funcionamiento video
 Para ver el sistema funcionando, haga click en la siguiente imagen:
