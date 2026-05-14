@@ -17,7 +17,9 @@ A la hora de generar el circuito físico, se replicó la esquemática y mapeo de
 
 # CODESYS y HMI
 
-# Funcionamiento
+# Funcionamiento video
+
+[![Modbus prueba](https://img.youtube.com/vi/4pVUBF1LWAE/0.jpg)](https://www.youtube.com/watch?v=4pVUBF1LWAE "Modbus prueba")
 
 # Referencias
 * Edirisinghe, E., Wu, G., Maggo, D., Cheng, C. T., Pang, T. Y., Rahman, A., ... & Lora, C. A. (2026). A Digital TwinEnabled Framework for Agrivoltaic System Design, Simulation, Monitoring and Control. Machines, 14(3), 254
