@@ -15,7 +15,11 @@ A la hora de generar el circuito físico, se replicó la esquemática y mapeo de
 
 <img width="1600" height="738" alt="image" src="https://github.com/user-attachments/assets/96e578ff-26d8-41c0-8261-029733e22d02" />
 
-# CODESYS y HMI
+# Montaje virtual
+Para poder conectar la ESP32 a CODESys, se hizo uso del protocolo Modbus, el cual es el actual estándar para la comunicación entre dispositivos celulares
+
+## CODESYS y HMI
+
 
 # Funcionamiento video
 Para ver el sistema funcionando, haga click en la siguiente imagen:
