@@ -28,3 +28,5 @@ Para ver el sistema funcionando, haga click en la siguiente imagen:
 
 # Referencias
 * Edirisinghe, E., Wu, G., Maggo, D., Cheng, C. T., Pang, T. Y., Rahman, A., ... & Lora, C. A. (2026). A Digital TwinEnabled Framework for Agrivoltaic System Design, Simulation, Monitoring and Control. Machines, 14(3), 254
+* The Modbus Organization. Modbus FAQ: About The Modbus Organization. https://www.modbus.org/faq
+* Geeks for Geeks. (2025). Client Server Communication in Operating System. https://www.geeksforgeeks.org/operating-systems/client-server-communication-in-operating-system/
